@@ -18,6 +18,59 @@ For me, that changes the game. When the professor is going at full speed and I'm
 
 ---
 
+## Installation
+
+### Loading as an Unpacked Extension in Chrome
+
+1. **Download the project** — Clone or download this repository to your computer:
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/caption-assist.git
+   ```
+
+2. **Open Chrome's extension manager** — Navigate to `chrome://extensions/` in your address bar.
+
+3. **Enable Developer Mode** — Toggle the **Developer mode** switch in the top-right corner.
+
+4. **Load the extension** — Click **Load unpacked** and select the `caption-assist` folder (the one containing `manifest.json`).
+
+5. **Pin the extension** — Click the puzzle piece icon in Chrome's toolbar, then click the pin icon next to **Caption Assist** so it's always visible.
+
+That's it. No build step, no `npm install`, no compilation. The extension is ready to use.
+
+---
+
+## Usage
+
+1. **Open a Google Doc** — Navigate to any document at `docs.google.com`.
+
+2. **Start listening** — Click the Caption Assist icon in the toolbar and hit **Start Listening**. Your browser will ask for microphone permission the first time — allow it.
+
+3. **Watch suggestions appear** — As speech is detected, a dark suggestion bar appears at the bottom of the screen showing the transcribed text.
+
+4. **Accept or dismiss:**
+   - Press **Tab** to insert the suggestion into your document at the cursor position.
+   - Press **Esc** to dismiss the suggestion without inserting anything.
+
+5. **Stop listening** — Click the extension icon again and hit **Stop Listening**, or close the tab.
+
+### Status Indicators
+
+| Indicator | Meaning |
+|---|---|
+| Pulsing green dot (bottom-right) | Microphone is active and listening |
+| Static red dot | Microphone is inactive |
+| Popup shows "Listening" in green | Extension is running |
+| Popup shows "Inactive" in red | Extension is stopped |
+
+### Tips
+
+- The extension only works on Google Docs pages — it won't activate on other sites.
+- If speech recognition stops unexpectedly, Caption Assist automatically restarts it.
+- You stay in full control — nothing is ever typed into your document without you pressing Tab.
+- All processing happens locally in your browser. No audio or text is sent to any external server.
+
+---
+
 ## Under the Hood
 
 ### Architecture
